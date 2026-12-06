@@ -69,7 +69,10 @@ details p { max-width: 35rem; margin: 0 1.5rem 1.6rem 0; color: #4e514c; }
 .visit .label { color: #ff7882; }
 .visit-grid { align-items: start; }
 .visit-grid p:not(.label) { color: #d9dbd4; }
-.visit-grid h2 + p { margin: 1.35rem 0 .65rem; }
+.branch { margin-top: 1.6rem; padding-top: 1.4rem; border-top: 1px solid #56565a; }
+.branch h3 { font-size: clamp(1.7rem,3vw,2.5rem); }
+.branch p { margin: .7rem 0; }
+.branch .text-link { display: inline-flex; align-items: center; min-height: 44px; }
 .contact { border-left: 1px solid #696c65; padding-left: 12%; align-self: stretch; }
 h3 { font-size: clamp(2rem,3.3vw,3.3rem); line-height: 1.16; margin: 0; }
 .contact p:not(.label) { max-width: 28rem; margin-bottom: 1.65rem; }
