@@ -15,6 +15,8 @@ La versión de prueba incluye la etiqueta `robots` con `noindex, nofollow` y una
 ## Contenido y recursos
 
 - Los enlaces sociales apuntan a los perfiles de Instagram y Facebook facilitados para la propuesta.
-- La dirección y el teléfono proceden de la [ficha de ZION en AJP Tour](https://ajptour.com/es/club/11288) y de [Smoothcomp](https://smoothcomp.com/es/club/46321). Las consultas sobre horarios y precios se dirigen a la academia.
+- Los horarios por día, la atención de secretaría y la excepción de Cerro Colorado proceden de la [grilla del 27 de noviembre de 2026](https://www.instagram.com/zion_bjj_peru/p/DgQ7MKZvLzU/). Cada afiche enlaza a su publicación. El texto de esa grilla menciona muay thai, pero el cuadro no indica un turno específico.
+- La [información de Facebook](https://www.facebook.com/zionmmaaqp/about) confirma el teléfono, la dirección y el correo de contacto.
+- Los perfiles de Renan Chávez Tapia y José Arapa se documentan con las fuentes enlazadas en la sección Equipo. Los afiches de Instagram muestran las disciplinas y no identifican por nombre a las personas fotografiadas.
 - El escudo del gorila está en `assets/gorila-zion.svg`. Se vectorizó a partir de la referencia facilitada. El rostro y la marca superior se trazaron y la leyenda inferior se reconstruyó con contornos. La fotografía de portada es ilustrativa, generada para este diseño.
 - Anton usa la licencia SIL Open Font License, incluida en `assets/anton-license.txt`.

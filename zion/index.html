@@ -8,7 +8,8 @@
   <meta name="description" content="Conoce ZION, academia de jiu-jitsu brasileño y artes marciales mixtas en Cayma, Arequipa. Consulta las clases y encuentra el tatami.">
   <title>ZION | Jiu-jitsu y MMA en Arequipa</title>
   <link rel="icon" href="./assets/gorila-zion.svg" type="image/svg+xml">
-  <link rel="preload" href="./assets/anton.ttf" as="font" type="font/ttf" crossorigin>
+  <meta name="color-scheme" content="light dark">
+  <link rel="preload" href="./assets/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./estilo.css">
 </head>
 <body id="inicio">
@@ -16,7 +17,7 @@
 <header>
   <div class="bar wrap">
     <a class="brand" href="#inicio" aria-label="Zion, inicio"><img src="./assets/gorila-zion.svg" alt="" width="60" height="60"><span>ZION<small>BJJ &amp; MMA</small></span></a>
-    <nav aria-label="Navegación principal"><a href="#disciplinas">Disciplinas</a><a href="#visitanos">Visítanos</a></nav>
+    <nav aria-label="Navegación principal"><a href="#disciplinas">Clases</a><a href="#horarios">Horarios</a><a href="#equipo">Equipo</a><a href="#visitanos">Visítanos</a></nav>
     <div class="social-head" role="group" aria-label="Redes sociales de ZION">
       <a href="https://www.instagram.com/zion_bjj_peru/?hl=es" target="_blank" rel="noopener" aria-label="ZION en Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.5" r="1.2"/></svg></a>
       <a href="https://www.facebook.com/zionmmaaqp/?locale=es_LA" target="_blank" rel="noopener" aria-label="ZION en Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.2 22v-8.8h3l.5-3.5h-3.5V7.5c0-1 .3-1.7 1.8-1.7h1.9V2.6a24 24 0 0 0-2.8-.2c-2.9 0-4.9 1.8-4.9 5v2.3H7v3.5h3.2V22z"/></svg></a>
@@ -26,12 +27,12 @@
 </header>
 <main id="contenido">
   <section class="hero" aria-labelledby="titulo">
-    <img class="cover" src="./assets/tatami.jpg" alt="" fetchpriority="high" width="1536" height="1024">
+    <picture><source media="(max-width: 700px)" srcset="./assets/tatami-movil.webp"><img class="cover" src="./assets/tatami.webp" alt="" fetchpriority="high" width="1536" height="1024"></picture>
     <div class="wrap hero-inner">
       <p class="kicker"><span></span> ACADEMIA ZION</p>
       <h1 id="titulo">JIU-JITSU<br><em>EN AREQUIPA.</em></h1>
       <p class="intro">Jiu-jitsu brasileño y artes marciales mixtas en Cayma. Conoce el entrenamiento y da tu primer paso en el tatami.</p>
-      <div class="actions"><a class="button" href="#contacto">Consultar clases</a><a class="text-link" href="#disciplinas">Ver disciplinas</a></div>
+      <div class="actions"><a class="button" href="#horarios">Ver horarios</a><a class="text-link" href="#disciplinas">Explorar clases</a></div>
     </div>
   </section>
   <div class="location-strip"><div class="wrap strip-inner"><span class="place"><svg viewBox="0 0 24 24" height="20" width="20" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> CAYMA, AREQUIPA</span><span class="address">Av. Cayma 610</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Zion+MMA+Av.+Cayma+610+Arequipa+Peru" target="_blank" rel="noopener">Ver mapa</a></div></div>
@@ -39,21 +40,48 @@
     <div class="section-title"><p class="label">DISCIPLINAS</p><h2 id="entrena">En el tatami<span>.</span></h2></div>
     <div class="disciplines">
       <details open><summary>Jiu-jitsu brasileño<span class="toggle" aria-hidden="true"></span></summary>
-        <p>El BJJ se centra en el equilibrio, las posiciones y el control en el suelo. Se practica en pareja, con kimono (gi) o sin él (no-gi).</p>
+        <div class="class-body"><a class="poster" href="./assets/jiu-jitsu.webp" aria-label="Ampliar afiche de Jiu-jitsu brasileño"><img loading="lazy" decoding="async" width="512" height="640" src="./assets/jiu-jitsu.webp" alt="Afiche de Jiu-jitsu brasileño publicado por ZION"></a>
+        <div><p>Equilibrio y control de posiciones. Hay grupos con kimono (gi), sin kimono (no-gi), para principiantes, niños y adolescentes.</p><a class="text-link" href="https://www.instagram.com/zion_bjj_peru/p/DgIAy0viWWS/" target="_blank" rel="noopener">Publicación de ZION</a></div></div>
       </details>
       <details><summary>Artes marciales mixtas<span class="toggle" aria-hidden="true"></span></summary>
-        <p>Las MMA combinan el trabajo de pie con la lucha y el movimiento en el suelo. Consulta con la academia qué grupo está disponible para tu nivel.</p>
+        <div class="class-body"><a class="poster" href="./assets/mma.webp" aria-label="Ampliar afiche de Artes marciales mixtas"><img loading="lazy" decoding="async" width="512" height="640" src="./assets/mma.webp" alt="Afiche de Artes marciales mixtas publicado por ZION"></a>
+        <div><p>Las clases de MMA combinan entrenamiento de pie, lucha y trabajo en el suelo.</p><a class="text-link" href="https://www.instagram.com/zion_bjj_peru/p/DgNYHgRjNm_/" target="_blank" rel="noopener">Publicación de ZION</a></div></div>
+      </details>
+      <details><summary>Kickboxing<span class="toggle" aria-hidden="true"></span></summary>
+        <div class="class-body"><a class="poster" href="./assets/kickboxing.webp" aria-label="Ampliar afiche de Kickboxing"><img loading="lazy" decoding="async" width="512" height="640" src="./assets/kickboxing.webp" alt="Afiche de Kickboxing publicado por ZION"></a>
+        <div><p>Trabajo de ritmo, distancia y coordinación con guantes.</p><a class="text-link" href="https://www.instagram.com/zion_bjj_peru/p/DgXWsOsgTub/" target="_blank" rel="noopener">Publicación de ZION</a></div></div>
+      </details>
+      <details><summary>Boxeo<span class="toggle" aria-hidden="true"></span></summary>
+        <div class="class-body"><a class="poster" href="./assets/boxeo.webp" aria-label="Ampliar afiche de Boxeo"><img loading="lazy" decoding="async" width="512" height="640" src="./assets/boxeo.webp" alt="Afiche de Boxeo publicado por ZION"></a>
+        <div><p>Práctica de coordinación, precisión y reflejos en pareja.</p><a class="text-link" href="https://www.instagram.com/zion_bjj_peru/p/Df90fwtCOA9/" target="_blank" rel="noopener">Publicación de ZION</a></div></div>
+      </details>
+      <details><summary>Lucha olímpica<span class="toggle" aria-hidden="true"></span></summary>
+        <div class="class-body"><a class="poster" href="./assets/lucha.webp" aria-label="Ampliar afiche de Lucha olímpica"><img loading="lazy" decoding="async" width="512" height="640" src="./assets/lucha.webp" alt="Afiche de Lucha olímpica publicado por ZION"></a>
+        <div><p>Entrenamiento de pie centrado en el equilibrio y los derribos.</p><a class="text-link" href="https://www.instagram.com/zion_bjj_peru/p/Dfz8w-uj0j2/" target="_blank" rel="noopener">Publicación de ZION</a></div></div>
       </details>
     </div>
   </section>
+  <section class="schedule-band" id="horarios">
+    <div class="wrap program-grid"><div><p class="label">HORARIOS</p><h2>La semana<br>en ZION<span>.</span></h2>
+      <p>Elige un día para ver las clases. Todos los turnos son de Cayma, salvo la clase de MMA del sábado en Cerro Colorado.</p>
+      <p class="fine">Horario publicado el 27 de noviembre de 2026.</p>
+      <a class="text-link" href="./assets/horario.webp">Ampliar afiche original</a> · <a class="text-link" href="https://www.instagram.com/zion_bjj_peru/p/DgQ7MKZvLzU/">Instagram</a>
+    </div><div class="day-list"><details name="dias" open><summary>Lunes<span class="toggle" aria-hidden="true"></span></summary><dl class="times"><div><dt>06:00</dt><dd>Kickboxing</dd></div><div><dt>07:00</dt><dd>Kickboxing · BJJ ejecutivos (no-gi)</dd></div><div><dt>08:00</dt><dd>BJJ principiantes (no-gi)</dd></div><div><dt>09:00</dt><dd>BJJ (gi) · Boxeo</dd></div><div><dt>10:00</dt><dd>MMA</dd></div><div><dt>16:00</dt><dd>Lucha</dd></div><div><dt>16:30</dt><dd>BJJ niños (gi)</dd></div><div><dt>17:30</dt><dd>BJJ adolescentes (gi) · MMA</dd></div><div><dt>18:30</dt><dd>Kickboxing · BJJ (no-gi)</dd></div><div><dt>19:30</dt><dd>BJJ (gi)</dd></div><div><dt>20:30</dt><dd>Boxeo</dd></div></dl></details><details name="dias"><summary>Martes<span class="toggle" aria-hidden="true"></span></summary><dl class="times"><div><dt>06:00</dt><dd>Kickboxing</dd></div><div><dt>07:00</dt><dd>Kickboxing · BJJ ejecutivos (gi)</dd></div><div><dt>08:00</dt><dd>BJJ principiantes (no-gi)</dd></div><div><dt>09:00</dt><dd>BJJ (no-gi) · Boxeo</dd></div><div><dt>10:00</dt><dd>MMA</dd></div><div><dt>16:00</dt><dd>Lucha</dd></div><div><dt>16:30</dt><dd>BJJ niños (gi)</dd></div><div><dt>17:30</dt><dd>BJJ adolescentes (gi) · MMA</dd></div><div><dt>18:30</dt><dd>Kickboxing · BJJ (gi)</dd></div><div><dt>19:30</dt><dd>BJJ (no-gi)</dd></div><div><dt>20:30</dt><dd>Boxeo</dd></div></dl></details><details name="dias"><summary>Miércoles<span class="toggle" aria-hidden="true"></span></summary><dl class="times"><div><dt>06:00</dt><dd>Kickboxing</dd></div><div><dt>07:00</dt><dd>Kickboxing · BJJ ejecutivos (no-gi)</dd></div><div><dt>08:00</dt><dd>BJJ principiantes (no-gi)</dd></div><div><dt>09:00</dt><dd>BJJ (gi) · Boxeo</dd></div><div><dt>10:00</dt><dd>MMA</dd></div><div><dt>16:00</dt><dd>Lucha</dd></div><div><dt>16:30</dt><dd>BJJ niños (no-gi)</dd></div><div><dt>17:30</dt><dd>BJJ adolescentes (no-gi) · MMA</dd></div><div><dt>18:30</dt><dd>Kickboxing · BJJ (no-gi)</dd></div><div><dt>19:30</dt><dd>BJJ (gi)</dd></div><div><dt>20:30</dt><dd>Boxeo</dd></div></dl></details><details name="dias"><summary>Jueves<span class="toggle" aria-hidden="true"></span></summary><dl class="times"><div><dt>06:00</dt><dd>Kickboxing</dd></div><div><dt>07:00</dt><dd>Kickboxing · BJJ ejecutivos (gi)</dd></div><div><dt>08:00</dt><dd>BJJ principiantes (no-gi)</dd></div><div><dt>09:00</dt><dd>BJJ (no-gi) · Boxeo</dd></div><div><dt>10:00</dt><dd>MMA</dd></div><div><dt>16:00</dt><dd>Lucha</dd></div><div><dt>16:30</dt><dd>BJJ niños (gi)</dd></div><div><dt>17:30</dt><dd>BJJ adolescentes (gi) · MMA</dd></div><div><dt>18:30</dt><dd>Kickboxing · BJJ (gi)</dd></div><div><dt>19:30</dt><dd>BJJ (no-gi)</dd></div><div><dt>20:30</dt><dd>Boxeo</dd></div></dl></details><details name="dias"><summary>Viernes<span class="toggle" aria-hidden="true"></span></summary><dl class="times"><div><dt>06:00</dt><dd>Kickboxing</dd></div><div><dt>07:00</dt><dd>Kickboxing · BJJ ejecutivos (no-gi)</dd></div><div><dt>09:00</dt><dd>BJJ (gi) · Boxeo</dd></div><div><dt>10:00</dt><dd>MMA</dd></div><div><dt>17:30</dt><dd>MMA</dd></div><div><dt>19:00</dt><dd>Open mat · Kickboxing</dd></div></dl></details><details name="dias"><summary>Sábado<span class="toggle" aria-hidden="true"></span></summary><dl class="times"><div><dt>06:00</dt><dd>Kickboxing</dd></div><div><dt>07:00–08:30</dt><dd>MMA · Sede Cerro Colorado</dd></div><div><dt>08:30</dt><dd>BJJ principiantes (gi) · BJJ niños (no-gi)</dd></div><div><dt>09:30</dt><dd>BJJ (no-gi)</dd></div></dl></details></div></div>
+  </section>
+  <section class="team wrap" id="equipo"><p class="label">EQUIPO</p><h2>Jiu-jitsu en ZION<span>.</span></h2>
+    <div class="team-grid"><article><h3>Renan Chávez Tapia</h3><p>Responsable de ZION BJJ. Ha dirigido al equipo de jiu-jitsu de Arequipa en competiciones nacionales.</p><a class="text-link" href="https://smoothcomp.com/es/club/46321">Ficha del club</a> · <a class="text-link" href="https://hbanoticias.pe/delegacion-arequipena-destaca-en-el-summer-open-2024/">Trayectoria</a></article>
+    <article><h3>José Arapa</h3><p>Cinturón negro de jiu-jitsu brasileño. Entrenó al equipo de ZION para competir en no-gi y dirigió la delegación que compitió en Tacna.</p><a class="text-link" href="https://hbanoticias.pe/luchadores-arequipenos-entrenan-para-nuevo-nacional/">Entrevista al entrenador</a></article></div>
+  </section>
   <section class="visit" id="visitanos">
-    <div class="wrap visit-grid"><div><p class="label">VISÍTANOS</p><h2>Nos vemos<br>en <em>Cayma.</em></h2><p>Av. Cayma 610<br>Arequipa, Perú</p><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Zion+MMA+Av.+Cayma+610+Arequipa+Peru" target="_blank" rel="noopener">Cómo llegar</a></div>
+    <div class="wrap visit-grid"><div><p class="label">VISÍTANOS</p><h2>Nos vemos<br>en <em>Cayma.</em></h2><p>Av. Cayma 610 · 3.er piso, timbre 6<br>Arequipa, Perú</p><p>Secretaría de 07:00 a 11:00 y de 16:00 a 21:00.</p><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Zion+MMA+Av.+Cayma+610+Arequipa+Peru" target="_blank" rel="noopener">Cómo llegar</a></div>
     <div class="contact" id="contacto"><p class="label">CONTACTO</p><h3>¿Tu primera clase?</h3><p>Escribe a ZION para conocer los horarios, el costo de las clases y qué llevar a tu primer entrenamiento.</p>
       <a class="button" href="https://www.instagram.com/zion_bjj_peru/?hl=es" target="_blank" rel="noopener">Consultar por Instagram</a>
       <a class="phone" href="tel:+51965144600">Llamar al +51 965 144 600</a>
+      <a class="phone" href="https://wa.me/51906444098">WhatsApp +51 906 444 098</a>
+      <a class="phone" href="mailto:zionmma@yahoo.com">zionmma@yahoo.com</a>
     </div></div>
   </section>
 </main>
-<footer class="wrap"><a class="brand" href="#inicio" aria-label="Zion, volver al inicio"><img src="./assets/gorila-zion.svg" alt="" width="49" height="49"><span>ZION<small>BJJ &amp; MMA</small></span></a><span class="demo">Propuesta de diseño · Imagen ilustrativa</span><div class="social"><a href="https://www.instagram.com/zion_bjj_peru/?hl=es" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/zionmmaaqp/?locale=es_LA" target="_blank" rel="noopener">Facebook</a></div></footer>
+<footer class="wrap"><a class="brand" href="#inicio" aria-label="Zion, volver al inicio"><img src="./assets/gorila-zion.svg" alt="" width="49" height="49"><span>ZION<small>BJJ &amp; MMA</small></span></a><span class="demo">Propuesta de diseño · Portada ilustrativa</span><div class="social"><a href="https://www.instagram.com/zion_bjj_peru/?hl=es" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/zionmmaaqp/?locale=es_LA" target="_blank" rel="noopener">Facebook</a></div></footer>
 </body>
 </html>
