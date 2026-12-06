@@ -4,9 +4,9 @@
   font-display: swap;
 }
 :root {
-  --ink: #171918;
-  --paper: #f3f1ea;
-  --accent: #ff754b;
+  --ink: #101011;
+  --paper: #f4f3f1;
+  --accent: #ff3546;
   --headline: Anton, Impact, "Arial Narrow", sans-serif;
 }
 * { box-sizing: border-box; }
@@ -41,8 +41,8 @@ h1 { margin: 0; font-size: clamp(4rem, 7.8vw, 8.2rem); letter-spacing: -.026em; 
 em { color: var(--accent); font-style: normal; }
 .intro { max-width: 26rem; font-size: 1.075rem; line-height: 1.55; color: #eeeee9; margin: 1.4rem 0 1.75rem; }
 .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1.55rem; }
-.button { display: inline-flex; align-items: center; justify-content: center; min-height: 3.05rem; padding: .78rem 1.45rem; color: #191815; background: var(--accent); text-decoration: none; font-weight: 700; }
-.button:hover { background: #ff976f; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 3.05rem; padding: .78rem 1.45rem; color: #fff; background: #c6182b; text-decoration: none; font-weight: 700; }
+.button:hover { background: #a60f20; }
 .text-link, .strip-inner a, .phone { font-weight: 600; text-underline-offset: .35em; text-decoration-thickness: 1px; }
 .text-link:hover, .strip-inner a:hover, .phone:hover { text-decoration-thickness: 2px; }
 .location-strip { background: var(--ink); color: var(--paper); }
@@ -53,9 +53,9 @@ em { color: var(--accent); font-style: normal; }
 .strip-inner a { margin-left: auto; font-size: .94rem; }
 .training, .visit-grid { display: grid; grid-template-columns: 1fr 1.18fr; gap: 8%; }
 .training { padding: clamp(4rem,7vw,7rem) 0; }
-.label { margin: 0 0 1rem; color: #774130; }
+.label { margin: 0 0 1rem; color: #a51b2a; }
 h2 { font-size: clamp(3.15rem,5.5vw,5.5rem); line-height: 1.09; letter-spacing: -.025em; margin: 0; }
-h2 span { color: #c34c28; }
+h2 span { color: #d32234; }
 .disciplines { border-top: 1px solid #989991; }
 details { border-bottom: 1px solid #bdbdb5; }
 summary { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; cursor: pointer; font-size: clamp(1.55rem, 2.25vw, 2.2rem); line-height: 1.25; list-style: none; padding: 1.15rem 0; }
@@ -65,8 +65,8 @@ summary::-webkit-details-marker { display: none; }
 .toggle::after { transform: rotate(90deg); }
 details[open] .toggle::after { display: none; }
 details p { max-width: 35rem; margin: 0 1.5rem 1.6rem 0; color: #4e514c; }
-.visit { background: #222623; color: var(--paper); padding: clamp(3.5rem, 6vw, 6rem) 0; }
-.visit .label { color: #ffa684; }
+.visit { background: #1c1c1e; color: var(--paper); padding: clamp(3.5rem, 6vw, 6rem) 0; }
+.visit .label { color: #ff7882; }
 .visit-grid { align-items: start; }
 .visit-grid p:not(.label) { color: #d9dbd4; }
 .visit-grid h2 + p { margin: 1.35rem 0 .65rem; }
@@ -76,6 +76,10 @@ h3 { font-size: clamp(2rem,3.3vw,3.3rem); line-height: 1.16; margin: 0; }
 .phone { display: table; margin-top: 1.2rem; }
 footer { min-height: 6rem; gap: 1.5rem; }
 .demo { color: #60635c; font-size: .84rem; }
+.social-head { display: flex; align-items: center; gap: .15rem; }
+.social-head a { display: grid; place-items: center; min-width: 44px; min-height: 44px; border-radius: 50%; }
+.social-head a:hover, .social-head a:focus-visible { color: var(--accent); background: #29292c; }
+.social-head svg { width: 21px; height: 21px; fill: currentColor; }
 .social { margin-left: auto; display: flex; gap: 1.4rem; }
 @media (max-width: 700px) {
   .wrap { width: 89%; }
@@ -95,6 +99,11 @@ footer { min-height: 6rem; gap: 1.5rem; }
   footer { padding: 1.5rem 0; flex-wrap: wrap; row-gap: 1rem; }
   .demo { order: 1; width: 100%; }
 }
+@media (max-width: 700px) {
+  .bar .brand img { width: 47px; height: 47px; }
+  .bar .head-cta { display: none; }
+  .bar { column-gap: .6rem; }
+}
 @media (max-width: 480px) {
   nav a[href="#visitanos"] { display: none; }
   .place { letter-spacing: .055em; }
@@ -105,7 +114,7 @@ footer { min-height: 6rem; gap: 1.5rem; }
 @media (max-width: 360px) {
   .bar { gap: .6rem; }
   .bar .brand { gap: .4rem; }
-  .bar .brand img { width: 32px; height: 32px; }
+  .bar .brand img { width: 41px; height: 41px; }
   .head-cta { padding-inline: .55rem; }
   h1 { font-size: 3.3rem; }
 }

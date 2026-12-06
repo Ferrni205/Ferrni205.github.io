@@ -16,5 +16,5 @@ La versión de prueba incluye la etiqueta `robots` con `noindex, nofollow` y una
 
 - Los enlaces sociales apuntan a los perfiles de Instagram y Facebook facilitados para la propuesta.
 - La dirección y el teléfono proceden de la [ficha de ZION en AJP Tour](https://ajptour.com/es/club/11288) y de [Smoothcomp](https://smoothcomp.com/es/club/46321). Las consultas sobre horarios y precios se dirigen a la academia.
-- El monograma es una propuesta gráfica. La fotografía de portada es ilustrativa, generada para este diseño.
+- El escudo del gorila está en `assets/gorila-zion.svg`. Se vectorizó a partir de la referencia facilitada. El rostro y la marca superior se trazaron y la leyenda inferior se reconstruyó con contornos. La fotografía de portada es ilustrativa, generada para este diseño.
 - Anton usa la licencia SIL Open Font License, incluida en `assets/anton-license.txt`.
